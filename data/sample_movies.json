@@ -1,0 +1,8 @@
+[
+  {"title": "Toy Story", "rating": 4.5, "codeAnalogy": "Clean object-oriented structure"},
+  {"title": "The Matrix", "rating": 4.3, "codeAnalogy": "Complex but revolutionary"},
+  {"title": "Inception", "rating": 4.2, "codeAnalogy": "Deep recursion"},
+  {"title": "Pulp Fiction", "rating": 4.1, "codeAnalogy": "Non-linear control flow"},
+  {"title": "Fight Club", "rating": 3.9, "codeAnalogy": "Twisty logic"},
+  {"title": "The Room", "rating": 1.5, "codeAnalogy": "Needs major refactor"}
+]

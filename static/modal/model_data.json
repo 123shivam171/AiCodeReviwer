@@ -1,0 +1,16 @@
+{
+  "models": [
+    {
+      "name": "gpt-4o-mini",
+      "provider": "openai",
+      "description": "Fast and cost-effective model for code analysis"
+    },
+    {
+      "name": "o1-mini",
+      "provider": "openai",
+      "description": "Advanced reasoning model"
+    }
+  ],
+  "default_model": "gpt-4o-mini"
+}
+

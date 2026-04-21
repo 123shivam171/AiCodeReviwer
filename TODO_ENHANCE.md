@@ -1,0 +1,6 @@
+- [x] Added animations to CSS for typing/metric/AI reveal effects
+- [x] Advanced metrics (Cyclomatic details, Halstead) ✅
+- [x] Interactive charts (complexity graph) ✅
+- [x] Dark/light theme toggle ✅
+- [ ] Multiple file analysis
+- [x] Export report PDF ✅

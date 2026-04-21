@@ -1,0 +1,8 @@
+[
+  {"id": "perfect", "title": "Perfect Quality", "emoji": "🏆", "desc": "Flawless code"},
+  {"id": "secure", "title": "Secure Pro", "emoji": "🛡️", "desc": "No vulnerabilities"},
+  {"id": "efficient", "title": "Efficient", "emoji": "⭐⭐⭐⭐", "desc": "High performance"},
+  {"id": "optimized", "title": "Optimized", "emoji": "⚡", "desc": "Peak efficiency"},
+  {"id": "ml", "title": "ML Ready", "emoji": "🤖", "desc": "ML patterns detected"},
+  {"id": "recursion", "title": "Recursion Master", "emoji": "♾️", "desc": "Advanced recursion"}
+]
