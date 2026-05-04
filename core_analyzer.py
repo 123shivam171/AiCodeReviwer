@@ -79,7 +79,9 @@ Concise refactor only!"""
         )
         return response.choices[0].message.content.strip()
     except Exception as e:
-        return f"# Refactor error: {str(e)[:50]}"
+        import traceback
+        tb = traceback.format_exc()
+        return f"# Refactor ERROR: {str(e)}\n## Traceback:\n```\n{tb[:800]}\n``` # Fix: Check API key/connection"
 
 
 def halstead_metrics(code: str) -> Dict[str, float]:
@@ -112,8 +114,14 @@ def halstead_metrics(code: str) -> Dict[str, float]:
             "effort": round(effort, 2),
             "time": round(time, 2),
         }
-    except Exception:
-        return {"volume": 0.0, "difficulty": 0.0, "effort": 0.0, "time": 0.0}
+    except Exception as e:
+        import traceback
+        tb = traceback.format_exc()
+        return {
+            "volume": 0.0, "difficulty": 0.0, "effort": 0.0, "time": 0.0,
+            "error": f"Halstead parse error: {str(e)}",
+            "traceback": tb[:500]
+        }
 
 
 def complexity_chart(

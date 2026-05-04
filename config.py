@@ -7,6 +7,9 @@ LINES_THRESHOLD = 100
 SCORE_PASS = 70
 
 DEFAULT_MODEL = "gpt-4o-mini"
+GROQ_API_KEY = "gsk_"  # Replace with your full Groq API key or use os.getenv("GROQ_API_KEY")
+GROQ_BASE_URL = "https://api.groq.com/openai/v1"
+GROQ_MODEL = "llama-3.3-70b"
 MAX_TOKENS = 400
 TEMPERATURE = 0.2
 
